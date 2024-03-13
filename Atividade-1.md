@@ -13,7 +13,42 @@ Na sequência, são apresentadas as funções do produto (requisitos funcionais)
 
 | Código | Requisito | Prioridade |
 | ----------- | ----------- | ----------- | 
-| RF1 | O sistema deve permitir o cadastro de aviões.|
-| RF2 | O sistema deve permitir o cadastro de voos.|
-| RF3 | O sistema deve permitir o cadastro de fabricante.|
- 
+| RF1 | O sistema deve permitir o cadastro de aviões.|(X)Essencial ( )Desejável ( )opcional
+| RF2 | O sistema deve permitir o cadastro de voos.|(X)Essencial ( )Desejável ( )opcional
+| RF3 | O sistema deve permitir o cadastro de fabricante.|(X)Essencial ( )Desejável ( )opcional
+
+Quadro 1 – Descrição das funções do subsistema Gerenciar informações de aviões
+
+### 1.1.2 Lista de funções do subsistema Gerenciar informações de empregados
+
+| Código | Requisito | Prioridade |
+| ----------- | ----------- | ----------- | 
+| RF09 | O sistema deve permitir o cadastro de empregados.|(X)Essencial ( )Desejável ( )opcional
+| RF10 | O sistema deve permitir a listagem de empregados.|(X)Essencial ( )Desejável ( )opcional
+
+Quadro 2 – Descrição das funções do subsistema Gerenciar informações de empregados
+
+ ### 1.1.3 Lista de funções do subsistema Gerenciar informações de pilotos
+
+| Código | Requisito | Prioridade |
+| ----------- | ----------- | ----------- | 
+| RF11 | O sistema deve permitir o cadastro de pilotos.|(X)Essencial ( )Desejável ( )opcional
+| RF12 | O sistema deve permitir o cadastro de modelos.|(X)Essencial ( )Desejável ( )opcional
+| RF13 | O sistema deve permitir a listagem de pilotos.|(X)Essencial ( )Desejável ( )opcional
+| RF14 | O sistema deve permitir a listagem de modelos.|(X)Essencial ( )Desejável ( )opcional
+| RF15 | O sistema deve permitir a exclusão de modelos.|(X)Essencial ( )Desejável ( )opcional
+
+Quadro 3 – Descrição das funções do subsistema Gerenciar informações de pilotos
+
+## 1.1 Requisitos não funcionais
+
+Na sequência, são apresentados os requisitos não funcionais que representam declarações sobre a qualidade do comportamento do software ou, até mesmo, restrições sobre como ele produz um resultado desejado.
+
+### Requisitos de software
+
+| Requisito | Descrição|
+| ----------- | ----------- | 
+| SGBD | MySQL, versão 8.0 ou superior.|
+| Linguagem de programação | Linguagem Java.|
+
+Quadro 4 – Descrição dos requisitos não funcionais de software
