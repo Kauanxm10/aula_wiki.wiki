@@ -52,3 +52,6 @@ Na sequência, são apresentados os requisitos não funcionais que representam d
 | Linguagem de programação | Linguagem Java.|
 
 Quadro 4 – Descrição dos requisitos não funcionais de software
+
+### 1.2.2 Requisitos de segurança
+
