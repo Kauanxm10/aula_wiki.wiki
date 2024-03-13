@@ -9,5 +9,11 @@ Na sequência, são apresentadas as funções do produto (requisitos funcionais)
 
 ### 1.1.1 Lista de funções do subsistema Gerenciar informações de aviões
 
+### Table
 
+| Código | Requisito | Prioridade |
+| ----------- | ----------- | ----------- | 
+| RF1 | O sistema deve permitir o cadastro de aviões.|
+| RF2 | O sistema deve permitir o cadastro de voos.|
+| RF3 | O sistema deve permitir o cadastro de fabricante.|
  
